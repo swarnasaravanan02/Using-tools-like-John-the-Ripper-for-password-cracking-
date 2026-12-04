@@ -1,4 +1,7 @@
 # Using-tools-like-John-the-Ripper-for-password-cracking
+## NAME: SWARNA PRIYA S
+## REG.NO:212225040447
+## DATE: 04.12.2026
 ## AIM:
 To crack password hashes using John the Ripper in Kali Linux.
 ## REQUIREMENTS:
@@ -55,6 +58,11 @@ john --show myhashes.txt
 
 ## OUTPUT:
 Cracked Passwords from Hash File
+<img width="1155" height="888" alt="Screenshot 2026-11-24 183958" src="https://github.com/user-attachments/assets/a0fb41c0-db2a-4907-a8f3-c4052d38da0f" />
+
+<img width="955" height="1133" alt="image" src="https://github.com/user-attachments/assets/4eb6e94e-9d4f-412c-b3a8-e259b28a160b" />
+<img width="961" height="1137" alt="image" src="https://github.com/user-attachments/assets/5fb1f6c5-dfac-40ae-b2f5-74f8f566b01b" />
+
 
 ## RESULT:
 The password hashes were successfully cracked using John the Ripper.
